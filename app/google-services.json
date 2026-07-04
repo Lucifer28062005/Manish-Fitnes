@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "61260776735",
+    "project_id": "manish-fitness",
+    "storage_bucket": "manish-fitness.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:61260776735:android:c6cad46bfaa7fe8d64dc2a",
+        "android_client_info": {
+          "package_name": "com.example.manishfitness"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5Gn9wUyVd3x18_V23fxYl_HaG0ddzqzE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
